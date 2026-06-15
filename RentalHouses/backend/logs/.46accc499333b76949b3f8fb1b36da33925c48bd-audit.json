@@ -9,6 +9,16 @@
             "date": 1781282977860,
             "name": "logs\\combined-2026-06-12.log",
             "hash": "d95f0478dc62530ab118c39b4ebd75f85e3d75211659827960dd1631197c8e67"
+        },
+        {
+            "date": 1781447169784,
+            "name": "logs\\combined-2026-06-14.log",
+            "hash": "fa341b82b28329e9c1715d0584712e9d060144fe5e6a079a1cf616f2e87515f7"
+        },
+        {
+            "date": 1781512865058,
+            "name": "logs\\combined-2026-06-15.log",
+            "hash": "e494911aedf51d17c5d2a951a7b1b4997fccceb2e6de436088b1620526427b06"
         }
     ],
     "hashType": "sha256"
